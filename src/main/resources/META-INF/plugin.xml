@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.example.hello-clion</id>
+    <name>Hello CLion</name>
+    <vendor>You</vendor>
+    <version>0.1.0</version>
+
+    <idea-version since-build="241"/>
+    <depends>com.intellij.modules.clion</depends>
+
+    <actions>
+        <action id="com.example.HelloAction"
+                class="com.example.HelloAction"
+                text="Say Hello (CLion Plugin)">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
