@@ -7,6 +7,6 @@ import com.intellij.openapi.ui.Messages;
 public class HelloAction extends AnAction {
     @Override
     public void actionPerformed(AnActionEvent e) {
-        Messages.showInfoMessage("Привет! Это твой первый плагин для CLion!", "Hello");
+        Messages.showInfoMessage("Привет! Это мой первый плагин для CLion в рамках лабораторной работы ИСРПО!", "Hello");
     }
 }

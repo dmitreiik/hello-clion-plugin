@@ -1,0 +1,12 @@
+CLion plugin hello - documentation.
+
+Autor: dmitreiik (М3122)
+
+General
+
+**Clion plugin hello** - Это просто плагин для Clion, создающий команду в меню Tools.
+
+General functional
+- Добавляет пункт меню "Say Hello (Сlion Plugin)"
+- При нажатии показывает привественное сообщение
+ 
